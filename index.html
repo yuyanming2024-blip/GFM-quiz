@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#5365c0">
 <title>全科医学 · 知学题库</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="./style.css?v=6">
+<link rel="stylesheet" href="./style.css?v=7.2">
 </head>
 <body class="locked">
 <svg width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true">
@@ -31,14 +31,14 @@
 </main>
 <div id="app" class="shell hidden">
  <aside class="sidebar" id="sidebar">
-  <div class="brand"><span class="mark"><svg><use href="#logo"/></svg></span><div class="brand-text"><strong>知学题库</strong><small>QUESTION STUDIO</small></div></div>
-  <button class="btn small mobile-close" id="mobileClose" data-act="mobile-close">关闭菜单</button>
-  <nav><div><div class="nav-caption">学习空间</div><div class="nav-set" id="navSet"></div></div></nav>
+  <div class="brand"><span class="mark"><svg><use href="#logo"/></svg></span><div class="brand-text"><strong>知学题库</strong><small>MEDICAL STUDY</small></div></div>
+  <button class="btn small mobile-close" id="mobileClose" data-act="mobile-close" aria-label="关闭菜单"><i data-icon="close"></i></button>
+  <nav aria-label="全部功能"><div><div class="nav-caption">学习空间</div><div class="nav-set" id="navSet"></div></div></nav>
   <div class="side-bottom"><div class="side-note" id="sideSummary"></div><button class="btn small wide" data-act="backup-export"><i data-icon="download"></i> 导出学习备份</button></div>
  </aside>
  <div class="main">
   <header class="topbar">
-   <button class="btn mobile-menu-button" id="mobileMenuButton" data-act="mobile-menu" aria-label="打开菜单" aria-expanded="false" aria-controls="sidebar"><i data-icon="menu"></i></button>
+   <button class="btn mobile-menu-button" id="mobileMenuButton" data-act="mobile-menu" aria-label="打开菜单" aria-expanded="false" aria-controls="drawer" aria-haspopup="dialog"><i data-icon="menu"></i></button>
    <div><div class="eyebrow" id="sectionName">全科医学</div><div class="page-title" id="topTitle">学习概览</div></div>
    <div class="top-actions"><span class="save-pill" id="savePill"></span><button class="btn small" data-act="nav" data-view="settings" aria-label="主题与设置" title="主题与设置"><i data-icon="palette"></i><span>主题</span></button><button class="btn small" data-act="lock" title="锁定题库" aria-label="锁定题库"><i data-icon="lock"></i></button></div>
   </header>
@@ -46,7 +46,8 @@
  </div>
 </div>
 <nav class="mobile-tabs" aria-label="快捷导航"></nav>
-<div class="mobile-backdrop" id="mobileBackdrop"></div>
+<dialog id="drawer" aria-label="功能菜单"></dialog>
+<dialog id="aux" aria-labelledby="auxTitle"></dialog>
 <dialog id="picker" aria-label="章节、小节与题型"></dialog>
 <dialog id="sheetBox" aria-label="本次答题卡"></dialog>
 <input type="file" id="filePicker" accept=".zip,.docx,.json,.txt,.md,.html,.htm" multiple hidden>
@@ -56,5 +57,5 @@
 <div id="busyBanner" class="toast hidden" role="status"></div>
 <script>const SITE={"key": "gp", "name": "全科医学", "id": "gp-combined", "en": "GENERAL PRACTICE", "count": 1331};</script>
 <script src="./jszip.min.js"></script>
-<script src="./app.js?v=6"></script>
+<script src="./app.js?v=7.2"></script>
 </body></html>
